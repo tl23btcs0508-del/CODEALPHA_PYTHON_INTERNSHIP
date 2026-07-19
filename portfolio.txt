@@ -1,0 +1,6 @@
+STOCK PORTFOLIO SUMMARY
+========================================
+AAPL - 5 shares x Rs.180 = Rs.900
+TSLA - 2 shares x Rs.250 = Rs.500
+----------------------------------------
+Total Investment Value = Rs.1400
